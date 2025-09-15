@@ -1,0 +1,22 @@
+{
+    "configurations": [
+        {
+            "type": "swift",
+            "request": "launch",
+            "args": [],
+            "cwd": "${workspaceFolder:playground-swift-something}",
+            "name": "Debug playground-swift-something",
+            "program": "${workspaceFolder:playground-swift-something}/.build/debug/playground-swift-something",
+            "preLaunchTask": "swift: Build Debug playground-swift-something"
+        },
+        {
+            "type": "swift",
+            "request": "launch",
+            "args": [],
+            "cwd": "${workspaceFolder:playground-swift-something}",
+            "name": "Release playground-swift-something",
+            "program": "${workspaceFolder:playground-swift-something}/.build/release/playground-swift-something",
+            "preLaunchTask": "swift: Build Release playground-swift-something"
+        }
+    ]
+}
